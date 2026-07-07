@@ -19,7 +19,6 @@ The project explores the integration of artificial intelligence, voice recogniti
 * Whisper / Faster-Whisper
 * AI APIs
 * PyAutoGUI
-* PyInstaller
 * SQLite
 
 ## Installation
